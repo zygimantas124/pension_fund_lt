@@ -1,0 +1,78 @@
+<!doctype html>
+
+<html>
+  <head>
+    <title>fondupalyginimas.lt</title>
+    <script src="data.js" defer></script>
+  </head>
+
+  <body>
+    <h6>fondupalyginimas.lt</h6>
+    <h1>Palyginkite II Pakopos Pensijų Fondų Valdytojų Rezultatus</h1>
+
+    <select id="type-select">
+      <option>1954-1960</option>
+      <option>1961-1967</option>
+      <option>1968-1974</option>
+      <option>1975-1981</option>
+      <option>1982-1988</option>
+      <option>1989-1995</option>
+      <option>1996-2002</option>
+      <option>2003-2009</option>
+      <option>Turo Išsaugojimo Pensijų Fondai</option>
+    </select>
+
+    <select id="manager-select">
+      <option>Allianz</option>
+      <option>Artea</option>
+      <option>Goindex</option>
+      <option>Luminor</option>
+      <option>SEB</option>
+      <option>Swedbank</option>
+    </select>
+
+    <select id="date-select">
+      <option value="ytd">Nuo Metų Pradžios</option>
+      <option value="1">1 Metai</option>
+      <option value="2">2 Metai</option>
+      <option value="3">3 Metai</option>
+      <option value="4">4 Metai</option>
+      <option value="5">5 Metai</option>
+      <option value="all">Visas Laikotarpis</option>
+    </select>
+
+    <select id="language-select">
+      <option>LT</option>
+      <option>EN</option>
+    </select>
+
+    <table id="cumulative-return-table">
+      <tr>
+        <th>Fondas</th>
+        <th>Bendra Grąža</th>
+      </tr>
+    </table>
+
+    <table id="average-return-table">
+      <tr>
+        <th>Fondas</th>
+        <th>Vidutinė Metinė Grąža</th>
+      </tr>
+    </table>
+
+    <table id="expenses-table">
+      <tr>
+        <th>Fondas</th>
+        <th>Bendrasis Išlaidų Koeficientas</th>
+      </tr>
+    </table>
+
+    <table id="participants-table">
+      <tr>
+        <th>Fondas</th>
+        <th>Dalyvių Skaičius</th>
+        <th>Pokytis</th>
+      </tr>
+    </table>
+  </body>
+</html>
